@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "amorey.roku",
+  "name": "Roku remote",
+  "version": "1.2.0",
+  "author": "amorey",
+  "description": "Bar remote for the Rokus on your network, over their local ECP API (port 8060)",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Roku remote",
+    "description": "D-pad, playback, volume, and app shortcuts, with a picker for every Roku found on your network",
+    "category": "Media",
+    "allowMultiple": true,
+    "defaultSection": "right",
+    "defaults": {
+      "host": "",
+      "name": "",
+      "dpadColor": ""
+    },
+    "schema": [
+      {
+        "key": "host",
+        "type": "string",
+        "label": "Roku IP or hostname (optional; Rokus are found automatically)"
+      },
+      {
+        "key": "name",
+        "type": "string",
+        "label": "Name for that Roku (optional)"
+      },
+      {
+        "key": "dpadColor",
+        "type": "string",
+        "label": "D-pad color (blank follows your theme; \"roku\" for Roku purple, \"theme\" for your accent, or #rrggbb)"
+      }
+    ]
+  }
+}
