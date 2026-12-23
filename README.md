@@ -28,7 +28,7 @@ itself, so there's nothing to configure.
 You need Omarchy with shell plugins (Omarchy Quattro or later). Then run:
 
 ```sh
-omarchy plugin add https://github.com/GITHUB_USER/omarchy-roku.git --enable
+omarchy plugin add https://github.com/chromedot/omarchy-roku.git --enable
 ```
 
 Omarchy shows a security warning and asks you to confirm, because plugins run
